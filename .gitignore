@@ -4,4 +4,11 @@
 .vscode/launch.json
 .vscode/ipch
 
-*.rymcu-esp32-devkitc
+!sdkconfig.defaults
+sdkconfig.*
+
+logs/*
+!logs/*.md
+
+components
+include/secrets.h
